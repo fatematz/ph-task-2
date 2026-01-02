@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+section {
+    justify-content: center;
+}
+.similar {
+    width: 1000px;
+    height: 300px;
+    /* border: 1px solid red; */
+    margin: 30px auto;
+    align-items: center;
+    padding: 0 30px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.space{
+    padding-top: 30px;
+}
+
+ .space p{
+    margin-top: 20px;
+}
+
+.img img {
+    width: 300px;
+    height: 200px;
+    border-radius: 30px;
+}
+
+.flex {
+    display: flex;
+}
+
+#bg-db {
+    background-color: #fff9db;
+}
+
+#bg-img-1 {
+    background-image: url(Cox-Bazar.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+#bg-img-2 {
+    background-image: url(Sundarbans\ Mangrove.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+
+.color h2, .color p{
+    color: whitesmoke;
+}
+
+.color-2{
+    color: #FFFF00;
+}
+
+
